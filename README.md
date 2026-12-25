@@ -4,11 +4,11 @@
 - **Game Development:** Working with game engines like Unity(espesially) and Unreal Engine.
 - **3D Design:** Using 3D modeling software for creating animations and designs.
 - **Technology and Hardware:** Passionate about computer hardware and electronic circuits.
-- **Coding:** Proficient in programming languages such as C# and JavaScript.
+- **Coding:** Proficient in programming languages such as C++, C# and JavaScript.
 
 ## 🌱 I’m currently learning
 - **HTML, CSS, JS:** Web Developing languages.
-- **C# and Unity:** Enhancing my skills in C# programming and Unity game development.
+- **C# and Unity:** Enhancing my skills in  C# programming and Unity game development.
 
 ## 💞️ I’m looking to collaborate on
 - **Game Development Projects:** Opportunities to work on exciting game projects and contribute to innovative ideas.
